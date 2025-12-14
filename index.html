@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaPlay | Premium Gaming Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="noise-layer"></div>
+  <header class="topbar">
+    <div class="logo">Nova<span>Play</span></div>
+    <nav class="main-nav">
+      <a href="/#/home" class="nav-link" data-route>Support</a>
+      <a href="/#/home" class="nav-link" data-route>Money per video</a>
+      <a href="/#/home" class="nav-link" data-route>Download launcher</a>
+      <a href="/#/home" class="nav-link" data-route>Buy license</a>
+    </nav>
+    <div class="topbar-actions">
+      <div class="language-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+      </div>
+      <a href="/#/account" class="cta" data-route>Personal account</a>
+    </div>
+  </header>
+
+  <main id="app">
+    <section id="home" class="view active">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Premium gaming platform</p>
+          <h1 data-i18n="hero.title">About us</h1>
+          <p class="lead" data-i18n="hero.description">
+            NovaPlay brings a next-generation launcher with lightning-fast updates, polished UI, and reliable security. Join thousands of creators earning more with every launch.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="/#/home" data-i18n="hero.buy">Buy now</a>
+            <a class="btn ghost" href="/#/home" data-i18n="hero.read">Read more</a>
+          </div>
+          <div class="login-card">
+            <h3 data-i18n="login.title">Demo login</h3>
+            <p class="muted" data-i18n="login.subtitle">Sign in to preview the personal account.</p>
+            <div class="form-grid">
+              <input type="text" id="login-username" placeholder="Login" aria-label="Login" />
+              <input type="password" id="login-password" placeholder="Password" aria-label="Password" />
+            </div>
+            <button class="btn primary full" id="login-btn" data-i18n="login.button">Enter account</button>
+            <p class="tiny" data-i18n="login.hint">No backend required. Data is stored locally.</p>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="floating-card">
+            <p class="muted" data-i18n="hero.stats">Live sessions</p>
+            <h3>12,480</h3>
+            <p class="muted" data-i18n="hero.substats">90 countries | 240 partners</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="advantages">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="advantages.eyebrow">Why gamers choose us</p>
+          <h2 data-i18n="advantages.title">Advantages</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card" data-tilt>
+            <div class="icon">🎮</div>
+            <h3 data-i18n="adv.p1.title">Seamless launcher</h3>
+            <p data-i18n="adv.p1.text">Optimized for fast updates and instant patch delivery.</p>
+          </article>
+          <article class="card" data-tilt>
+            <div class="icon">🔐</div>
+            <h3 data-i18n="adv.p2.title">Secure ecosystem</h3>
+            <p data-i18n="adv.p2.text">HWID binding and fraud detection protect your assets.</p>
+          </article>
+          <article class="card" data-tilt>
+            <div class="icon">💸</div>
+            <h3 data-i18n="adv.p3.title">Earn per view</h3>
+            <p data-i18n="adv.p3.text">Flexible monetization for streamers and media partners.</p>
+          </article>
+          <article class="card" data-tilt>
+            <div class="icon">⚡</div>
+            <h3 data-i18n="adv.p4.title">Cloud speed</h3>
+            <p data-i18n="adv.p4.text">Global CDN ensures smooth downloads worldwide.</p>
+          </article>
+          <article class="card" data-tilt>
+            <div class="icon">🤝</div>
+            <h3 data-i18n="adv.p5.title">Premium support</h3>
+            <p data-i18n="adv.p5.text">24/7 assistance for partners and key accounts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="media">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="video.eyebrow">See it in action</p>
+          <h2 data-i18n="video.title">Video review</h2>
+        </div>
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="NovaPlay review" allowfullscreen></iframe>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat-card">
+          <p class="eyebrow" data-i18n="stats.users">Users</p>
+          <h3>148K</h3>
+        </div>
+        <div class="stat-card">
+          <p class="eyebrow" data-i18n="stats.launches">Client launches</p>
+          <h3>3.4M</h3>
+        </div>
+        <div class="stat-card">
+          <p class="eyebrow" data-i18n="stats.updates">Updates</p>
+          <h3>420</h3>
+        </div>
+        <div class="stat-card">
+          <p class="eyebrow" data-i18n="stats.days">Days from opening</p>
+          <h3>860</h3>
+        </div>
+      </section>
+    </section>
+
+    <section id="account" class="view">
+      <div class="section-header">
+        <p class="eyebrow" data-i18n="account.eyebrow">Profile</p>
+        <h2 data-i18n="account.title">Personal account</h2>
+      </div>
+      <div class="account-grid">
+        <div class="table-card">
+          <table>
+            <tbody>
+              <tr>
+                <th data-i18n="account.uid">UID</th>
+                <td id="uid-cell">—</td>
+              </tr>
+              <tr>
+                <th data-i18n="account.login">Login</th>
+                <td id="login-cell">—</td>
+              </tr>
+              <tr>
+                <th data-i18n="account.group">Group</th>
+                <td id="group-cell">—</td>
+              </tr>
+              <tr>
+                <th data-i18n="account.reg">Registration date</th>
+                <td id="reg-cell">—</td>
+              </tr>
+              <tr>
+                <th data-i18n="account.last">Last login</th>
+                <td id="last-cell">—</td>
+              </tr>
+              <tr>
+                <th data-i18n="account.email">Email</th>
+                <td id="email-cell">—</td>
+              </tr>
+              <tr>
+                <th data-i18n="account.hwid">HWID</th>
+                <td>
+                  <div class="inline">
+                    <span id="hwid-cell">—</span>
+                    <button class="btn ghost sm" id="reset-hwid" data-i18n="account.reset">Reset</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <th data-i18n="account.license">License expiration</th>
+                <td id="license-cell">—</td>
+              </tr>
+              <tr>
+                <th data-i18n="account.activate">Key activation</th>
+                <td>
+                  <div class="inline">
+                    <input type="text" id="key-input" placeholder="XXXX-XXXX-XXXX" aria-label="Activation key" />
+                    <button class="btn primary sm" id="activate-key" data-i18n="account.activateBtn">Activate</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="actions-card">
+          <h3 data-i18n="account.actions">Actions</h3>
+          <div class="action-buttons">
+            <button class="btn secondary" data-i18n="account.promos">My promo codes</button>
+            <button class="btn secondary" data-i18n="account.purchases">Purchased goods</button>
+            <button class="btn secondary" data-i18n="account.download">Download launcher</button>
+            <button class="btn secondary" data-i18n="account.password">Change password</button>
+          </div>
+          <button class="btn ghost full" id="logout" data-i18n="account.logout">Log out</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>NovaPlay © 2024 • Crafted for creators</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
